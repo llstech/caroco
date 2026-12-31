@@ -51,7 +51,7 @@ button,a,nav,label,.gt,.pre,#avisos,.buy strong{-webkit-user-select:none;user-se
 /* preloader: a pimenta enche conforme o site carrega. Se algo falhar, some sozinho */
 .pre{position:fixed;inset:0;z-index:20;background:#17030a;display:grid;place-content:center;justify-items:center;gap:22px;transition:opacity .8s var(--suaviza),visibility .8s;animation:some .8s 12s forwards}.pre.fim{opacity:0;visibility:hidden}.pre svg{width:92px;height:118px;overflow:visible}.pre .ch{transform:scaleY(var(--q,.06));transform-origin:0 58px;transition:transform .7s var(--suaviza)}.pre b{font:800 34px/1 Fraunces,Georgia,serif;letter-spacing:-.03em;color:var(--papel)}@keyframes some{to{opacity:0;visibility:hidden}}
 .btn{min-height:56px;padding:0 26px;border:0;border-radius:99px;background:var(--ambar);color:var(--tinta);font-weight:600;font-size:17px}
-.a{pointer-events:none}
+.a{pointer-events:none}.sem3d{width:100%;height:100%;object-fit:contain;display:block;border-radius:12px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 #bg{position:fixed;inset:0;height:100lvh;z-index:-1;background:radial-gradient(circle at var(--lx,70%) var(--ly,55%),var(--g,#a01c22),transparent min(78vmax,820px))}
 #grain{position:fixed;inset:0;z-index:3;pointer-events:none;opacity:.075;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1.4 -.3'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E")}
@@ -179,9 +179,9 @@ dialog.sai{opacity:0;transition:opacity .3s var(--suaviza),translate .3s var(--s
 <a class="btn w" id="envia" target="_blank" rel="noopener">Enviar pedido pelo WhatsApp</a><p class="n">Você não paga nada agora. O WhatsApp abre com o pedido pronto.<br>Número: +55 38 9125-7930</p></dialog>
 <dialog id="foto" data-lenis-prevent autofocus tabindex="-1" aria-label="Foto do produto"><img alt=""><div class="c"><div class="dh"><h2></h2><button class="x" data-x>Fechar</button></div><p></p><div class="buy"></div></div></dialog>
 
-<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="lib/three.min.js"></script>
 <script>carga(.65)</script>
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script src="lib/lenis.min.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -296,7 +296,9 @@ const paint=p=>{const i=Math.min(3,Math.floor(p)),t=ss(.38,.62,p-i);gT.forEach((
 
 /* ---------- 3D ---------- */
 let R3;try{R3=new THREE.WebGLRenderer({canvas:$('#c'),alpha:true,antialias:true,powerPreference:'high-performance'})}catch(e){}
-if(!R3){solta();const f=()=>{rolar(1);paint(where())};addEventListener('scroll',f,{passive:true});f()}
+if(!R3){solta();
+  /* aparelho sem 3D: entra a foto do produto no lugar da garrafa */
+  const poe=(e,p)=>{if(e)e.innerHTML=`<img class="sem3d" src="fotos/${p.id}.jpg" alt="">`};poe($('#hero .bot'),by('tradicional'));poe($('#fim .bot'),by('churrasco'));pb.forEach((e,i)=>poe(e,pim[i]));dj.forEach((e,i)=>poe(e,doces[i]));setInterval(()=>$$('.pin').forEach(e=>e.classList.add('viva')),400);const f=()=>{rolar(1);paint(where())};addEventListener('scroll',f,{passive:true});f()}
 else{
 const T=THREE,V=(x,y,z)=>new T.Vector3(x,y,z);
 R3.toneMapping=T.ACESFilmicToneMapping;R3.toneMappingExposure=1;R3.shadowMap.enabled=true;R3.shadowMap.type=T.PCFSoftShadowMap;
