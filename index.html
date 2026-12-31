@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <title>Caroço, molhos artesanais de pimenta</title>
-<meta property="og:title" content="Caroço, molhos artesanais de pimenta"><meta property="og:description" content="Feitos à mão em Montes Claros, MG. Cada pimenta por R$ 25. Peça pelo WhatsApp."><meta property="og:image" content="https://llstech.github.io/caroco/fotos/compartilhar.jpg"><meta property="og:locale" content="pt_BR">
-<meta name="description" content="Pimentas por R$ 25 e doces por R$ 30, tudo artesanal. Peça pelo WhatsApp.">
+<meta property="og:title" content="Caroço, molhos artesanais de pimenta"><meta property="og:description" content="Feitos à mão em Montes Claros, MG. Cada pimenta por R$ 17. Peça pelo WhatsApp."><meta property="og:image" content="https://llstech.github.io/caroco/fotos/compartilhar.jpg"><meta property="og:locale" content="pt_BR">
+<meta name="description" content="Pimentas por R$ 17 e doces por R$ 30, tudo artesanal. Peça pelo WhatsApp.">
 <meta name="claude:search" content="Loja da Caroço, molhos de pimenta artesanais de Montes Claros, MG. A pessoa troca o sabor de uma garrafa 3D e de um pote de doce 3D, navega pelo catálogo com fotos, monta o carrinho e envia o pedido pelo WhatsApp. Página escura em vinho, âmbar e vermelho.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Onest:wght@400;500;600;700&family=Fraunces:opsz,wght@144,800&display=swap">
@@ -81,7 +81,7 @@ h1 i{font-style:normal;display:inline-block;width:.62em;text-align:center}
 </style>
 <section id="hero">
 <h1 aria-label="Caroço"><span aria-hidden="true">Car<i class="pep">o</i>ço</span></h1>
-<div class="t"><b>Pimenta artesanal de Minas, da adocicada à Carolina Reaper</b><p>Pimentas a <strong>R$&nbsp;25</strong>, doces a <strong>R$&nbsp;30</strong>. Peça sem cadastro, pelo WhatsApp.</p><div class="ac"><a class="btn" href="#sabores">Ver pimentas</a><a class="lk" href="#guia">Me ajude a escolher</a></div></div>
+<div class="t"><b>Pimenta artesanal de Minas, da adocicada à Carolina Reaper</b><p>Pimentas a <strong>R$&nbsp;17</strong>, doces a <strong>R$&nbsp;30</strong>. Peça sem cadastro, pelo WhatsApp.</p><div class="ac"><a class="btn" href="#sabores">Ver pimentas</a><a class="lk" href="#guia">Me ajude a escolher</a></div></div>
 <div class="a bot"></div>
 </section>
 
@@ -136,7 +136,7 @@ details{interpolate-size:allow-keywords}details::details-content{height:0;overfl
 <div id="guia"><h2>Qual combina com você?</h2><p>Toque em uma opção e veja a nossa indicação.</p>
 <div id="op" role="group" aria-label="O que você procura"></div><div id="ind" aria-live="polite"></div></div>
 <div class="top"><h2>Leve a sua para casa</h2><p>Toque na foto para ver de perto.</p></div>
-<h3 class="gt">Pimentas <span>R$&nbsp;25 cada</span></h3><div class="grade" id="gp"></div>
+<h3 class="gt">Pimentas <span>R$&nbsp;17 cada</span></h3><div class="grade" id="gp"></div>
 <h3 class="gt">Doces <span>R$&nbsp;30 cada</span></h3><div class="grade" id="gd"></div>
 <p id="nota">Imagens meramente ilustrativas.</p>
 <div id="como"><h2>Pedir leva um minuto</h2><ol><li><b>Escolha</b>Adicione as pimentas e os doces ao pedido.</li><li><b>Envie</b>O WhatsApp abre com a lista e o total prontos.</li><li><b>Combine</b>Acerte entrega e pagamento na conversa.</li></ol></div>
@@ -212,15 +212,15 @@ const avisa=(t,acao)=>{const c=$('#avisos'),e=document.createElement('div');e.cl
 
 /* PRODUTOS: para mudar preço, texto ou sabor, edite esta lista. p:null mostra "preço no WhatsApp" */
 const P=[
-{id:'churrasco',u:'Bom na picanha e na linguiça.',n:'Churrasco',t:'Molho de pimenta',d:'Sabor defumado e marcante',p:25,i:['Pimenta malagueta','Molho de tomate','Vinagre','Ervas finas','Alho','Sal'],c:'#e59006',g:'#a8460a'},
-{id:'reaper',u:'Comece com uma gota.',n:'Carolina Reaper',t:'Molho de pimenta',d:'Feito com uma das pimentas mais fortes do mundo',p:25,i:['Carolina Reaper','Molho de tomate','Vinagre','Sal'],c:'#a30d04',g:'#a30d12'},
-{id:'habanero',u:'Bom com frango e peixe.',n:'Habanero',t:'Molho de pimenta',d:'Sabor intenso e frutado',p:25,i:['Habanero','Molho de tomate','Vinagre','Sal'],c:'#dd4d04',g:'#b8380c'},
-{id:'pequi',u:'Bom no arroz e no frango.',n:'Pequi',t:'Molho de pimenta',d:'Sabor típico do Cerrado',p:25,i:['Pimenta malagueta','Polpa de pequi','Óleo de pequi','Molho de tomate','Vinagre','Sal'],c:'#d98408',g:'#8a5a0c'},
-{id:'biquinho',u:'Bom com petiscos e pastel.',n:'Malagueta com biquinho',t:'Molho de pimenta',d:'Equilibrado e levemente adocicado',p:25,i:['Pimenta malagueta','Pimenta biquinho','Molho de tomate','Vinagre','Sal'],c:'#b01e05',g:'#a31a1f'},
-{id:'dedo',u:'Bom em massas e refogados.',n:'Dedo de moça',t:'Molho de pimenta',d:'Equilibrado e levemente picante',p:25,i:['Pimenta dedo de moça','Molho de tomate','Vinagre','Sal'],c:'#940e06',g:'#8f1026'},
-{id:'cumari',u:'Bom na feijoada e no torresmo.',n:'Cumari',t:'Molho de pimenta',d:'Equilibrado e levemente picante',p:25,i:['Pimenta cumari','Molho de tomate','Vinagre','Sal'],c:'#a01604',g:'#9a1713'},
-{id:'tradicional',u:'Bom no arroz, no feijão e no ovo.',n:'Tradicional',t:'Molho de pimenta',d:'Equilibrado e levemente picante',p:25,i:['Pimenta malagueta','Molho de tomate','Vinagre','Sal'],c:'#b83004',g:'#a5230d'},
-{id:'conserva',u:'',n:'Pimenta em conserva',t:'',d:'Pimentas inteiras com alho e ervas finas',p:25,i:['Pimenta in natura','Óleo','Alho','Ervas finas','Sal']},
+{id:'churrasco',u:'Bom na picanha e na linguiça.',n:'Churrasco',t:'Molho de pimenta',d:'Sabor defumado e marcante',p:17,i:['Pimenta malagueta','Molho de tomate','Vinagre','Ervas finas','Alho','Sal'],c:'#e59006',g:'#a8460a'},
+{id:'reaper',u:'Comece com uma gota.',n:'Carolina Reaper',t:'Molho de pimenta',d:'Feito com uma das pimentas mais fortes do mundo',p:17,i:['Carolina Reaper','Molho de tomate','Vinagre','Sal'],c:'#a30d04',g:'#a30d12'},
+{id:'habanero',u:'Bom com frango e peixe.',n:'Habanero',t:'Molho de pimenta',d:'Sabor intenso e frutado',p:17,i:['Habanero','Molho de tomate','Vinagre','Sal'],c:'#dd4d04',g:'#b8380c'},
+{id:'pequi',u:'Bom no arroz e no frango.',n:'Pequi',t:'Molho de pimenta',d:'Sabor típico do Cerrado',p:17,i:['Pimenta malagueta','Polpa de pequi','Óleo de pequi','Molho de tomate','Vinagre','Sal'],c:'#d98408',g:'#8a5a0c'},
+{id:'biquinho',u:'Bom com petiscos e pastel.',n:'Malagueta com biquinho',t:'Molho de pimenta',d:'Equilibrado e levemente adocicado',p:17,i:['Pimenta malagueta','Pimenta biquinho','Molho de tomate','Vinagre','Sal'],c:'#b01e05',g:'#a31a1f'},
+{id:'dedo',u:'Bom em massas e refogados.',n:'Dedo de moça',t:'Molho de pimenta',d:'Equilibrado e levemente picante',p:17,i:['Pimenta dedo de moça','Molho de tomate','Vinagre','Sal'],c:'#940e06',g:'#8f1026'},
+{id:'cumari',u:'Bom na feijoada e no torresmo.',n:'Cumari',t:'Molho de pimenta',d:'Equilibrado e levemente picante',p:17,i:['Pimenta cumari','Molho de tomate','Vinagre','Sal'],c:'#a01604',g:'#9a1713'},
+{id:'tradicional',u:'Bom no arroz, no feijão e no ovo.',n:'Tradicional',t:'Molho de pimenta',d:'Equilibrado e levemente picante',p:17,i:['Pimenta malagueta','Molho de tomate','Vinagre','Sal'],c:'#b83004',g:'#a5230d'},
+{id:'conserva',u:'',n:'Pimenta em conserva',t:'',d:'Pimentas inteiras com alho e ervas finas',p:17,i:['Pimenta in natura','Óleo','Alho','Ervas finas','Sal']},
 {id:'abacaxi',u:'Boa com queijo e carne de porco.',n:'Geleia de abacaxi com pimenta',s:'Abacaxi com pimenta',doce:1,c:'#c06a08',t:'',d:'Equilibrada e levemente picante',p:30,i:['Pimenta dedo de moça','Abacaxi','Açúcar','Limão','Água']},
 {id:'morango',u:'Boa com queijo e torrada.',n:'Geleia de morango com pimenta',s:'Morango com pimenta',doce:1,c:'#5c0709',t:'',d:'Equilibrada e levemente picante',p:30,i:['Pimenta dedo de moça','Morango','Açúcar','Limão','Água']},
 {id:'compotas',u:'',n:'Doce em compota',s:'Compotas',doce:1,c:'#c08a4c',t:'',d:'Feito em Tebas, Leopoldina (MG). Escolha o sabor pelo WhatsApp.',p:30,i:['Frutas selecionadas','Produto artesanal'],o:'Doce de verdade'}];
